@@ -1,0 +1,24 @@
+{
+  "name": "s1_r5-at2_pbe1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaka12-bit/S1_R5-AT2_PBE1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kaka12-bit/S1_R5-AT2_PBE1/issues"
+  },
+  "homepage": "https://github.com/kaka12-bit/S1_R5-AT2_PBE1#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

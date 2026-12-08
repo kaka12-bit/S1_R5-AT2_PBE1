@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nome": "Workshop de Tecnologia",
+        "data": "2025-08-10"
+    },
+    {
+        "id": 2,
+        "nome": "Feira de Ciências",
+        "data": "2025-08-10"
+    },
+    {
+        "id": 3,
+        "nome": "Palestra de Programação",
+        "data": "2025-09-15"
+    },
+    {
+        "id": 4,
+        "nome": "Encontro de Desenvolvedores",
+        "data": "2025-10-20"
+    },
+    {
+        "id": 5,
+        "nome": "Hackathon",
+        "data": "2025-08-10"
+    }
+]
